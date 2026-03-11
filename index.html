@@ -394,6 +394,16 @@
       border-bottom: 1px solid rgba(184,151,42,0.4);
     }
 
+    .weather-notice {
+      margin-top: 1.2rem;
+      font-size: 0.92rem;
+      color: var(--stone);
+      background: var(--mist);
+      border-left: 3px solid var(--gold);
+      padding: 0.7rem 1rem;
+      border-radius: 0 3px 3px 0;
+    }
+
     /* ── JOIN BANNER ── */
     .join-banner {
       background: var(--moss);
@@ -600,7 +610,7 @@
   <!-- WEATHER -->
   <section class="reveal">
     <div class="section-label">天氣預報</div>
-    <h2>出發前請確認山區天氣</h2>
+    <h2 style="color: #c0392b;">若降雨機率超過30%，則取消活動</h2>
     <div class="weather-box">
       <div class="weather-icon">⛅</div>
       <div class="weather-info">
@@ -608,12 +618,13 @@
         <a href="https://www.cwa.gov.tw/V8/C/L/Mountain/Mountain.html?PID=D116" target="_blank">前往氣象預報頁面 →</a>
       </div>
     </div>
+
   </section>
 
   <!-- JOIN BANNER -->
   <div class="join-banner" id="join">
-    <h2>一起加入我們！</h2>
-    <a href="https://line.me/ti/g/wpfBWjAp3a" target="_blank" class="join-btn">加入 Line 群組，即報名完成</a>
+    <h2>加入我們！</h2>
+    <a href="https://line.me/ti/g/wpfBWjAp3a" target="_blank" class="join-btn">加入Line群組，即完成報名</a>
   </div>
 
   <!-- FOOTER -->
